@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Punjab Wood Works – Solid Wood Furniture in Ludhiana</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f1ea;--surface:#fffdf9;--ink:#1d1510;--muted:#6a5a4c;--line:#e0d6c6;--wood:#2e1d12;--teak:#8a5a2f;--brass:#b98a2e;--on-wood:#f5f1ea;--slot:#e9dfcf;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17100b;--surface:#20160f;--ink:#f3ece1;--muted:#b8a791;--line:#392a1e;--wood:#0f0a06;--teak:#c38a4e;--brass:#d9a84a;--on-wood:#f3ece1;--slot:#2a1d13;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17100b;--surface:#20160f;--ink:#f3ece1;--muted:#b8a791;--line:#392a1e;--wood:#0f0a06;--teak:#c38a4e;--brass:#d9a84a;--on-wood:#f3ece1;--slot:#2a1d13;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Karla',system-ui,sans-serif}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.1;margin:0}
+h2{font-size:clamp(28px,5vw,42px);letter-spacing:-.01em;margin-bottom:10px}
+p{margin:0}a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:68px 0}
+.sub{color:var(--muted);max-width:56ch;margin-bottom:30px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--wood);color:var(--on-wood)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--wood);z-index:30}
+nav{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{font:800 20px 'Fraunces',serif;text-decoration:none;white-space:nowrap}
+.logo span{color:var(--brass)}
+.links{display:flex;gap:20px;font-weight:500;font-size:15px}
+.links a{text-decoration:none;opacity:.85;white-space:nowrap}.links a:hover{opacity:1}
+.links a.m-only,.menu{display:none}
+.btn{display:inline-block;background:var(--brass);color:#1d1510;font:700 16px 'Karla',sans-serif;border:0;border-radius:6px;padding:13px 22px;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.menu{background:none;border:1.5px solid rgba(255,255,255,.35);border-radius:6px;padding:7px 14px;font:700 15px 'Karla',sans-serif;color:var(--on-wood);cursor:pointer}
+/* hero: wood grain is the memorable element */
+.hero{background:var(--wood);color:var(--on-wood);position:relative;overflow:hidden;padding:84px 0 76px}
+.hero::before{content:"";position:absolute;inset:0;background:
+repeating-linear-gradient(92deg,rgba(185,138,46,.10) 0 2px,transparent 2px 26px),
+repeating-linear-gradient(88deg,rgba(0,0,0,.28) 0 1px,transparent 1px 9px),
+repeating-linear-gradient(95deg,rgba(255,255,255,.04) 0 3px,transparent 3px 41px);opacity:.9}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(42px,8vw,84px);font-weight:800;letter-spacing:-.025em;max-width:13ch}
+.hero p.lead{font-size:19px;max-width:46ch;margin:20px 0 28px;opacity:.88}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:28px;flex-wrap:wrap;margin-top:44px;font-size:15px;opacity:.85}
+.trust b{display:block;font:800 22px 'Fraunces',serif;color:var(--brass)}
+.slot{display:flex;align-items:center;justify-content:center;text-align:center;border:2px dashed var(--line);border-radius:10px;color:var(--muted);font-size:14px;padding:10px;background:var(--slot)}
+.pic{position:relative;overflow:hidden;padding:0}.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.cat{text-decoration:none;display:grid;gap:8px}
+.cat .slot{aspect-ratio:1}
+.cat b{font:600 19px 'Fraunces',serif}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tab{background:var(--surface);color:var(--ink);border:1.5px solid var(--line);border-radius:99px;padding:7px 16px;font:500 15px 'Karla',sans-serif;cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--wood);color:var(--on-wood);border-color:var(--wood)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.item .slot{aspect-ratio:4/3;border:0;border-radius:0;border-bottom:1px solid var(--line)}
+.item div.in{padding:14px 16px 16px}
+.item h3{font-size:19px}
+.item .wd{color:var(--muted);font-size:14px;margin:2px 0 8px}
+.item .pr{font-weight:700;color:var(--teak)}
+.item a{display:inline-block;margin-top:8px;font-weight:700;font-size:15px}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+.alt{background:var(--surface);border-block:1px solid var(--line)}
+.woods{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.woods div{border-left:4px solid var(--brass);padding:4px 0 4px 14px}
+.woods b{font:600 20px 'Fraunces',serif;display:block}
+.woods span{color:var(--muted);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;counter-reset:s;padding:0;list-style:none;margin:0}
+.steps li{counter-increment:s;border-top:3px solid var(--wood);padding-top:12px}
+.steps li::before{content:"Step " counter(s);font-size:13px;color:var(--teak);font-weight:700;display:block}
+.steps b{font:600 20px 'Fraunces',serif;display:block;margin:2px 0 4px}
+.steps span{color:var(--muted);font-size:15px}
+.enq{display:grid;grid-template-columns:1fr 1fr;gap:32px;background:var(--wood);color:var(--on-wood);border-radius:14px;padding:32px}
+.enq .sub{color:inherit;opacity:.8}
+form{display:grid;gap:13px}
+label{font-weight:700;font-size:15px;display:grid;gap:5px}
+input,select,textarea{font:inherit;color:#1d1510;background:#fffdf9;border:1.5px solid transparent;border-radius:6px;padding:11px 12px;width:100%}
+textarea{min-height:84px;resize:vertical}
+.err{color:#ffb4a8;font-size:14px;min-height:18px}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px}
+.card b{display:block;margin-bottom:4px}
+.map{margin-top:16px;aspect-ratio:16/6}
+footer{background:var(--wood);color:var(--on-wood);padding:26px 0;font-size:14px;opacity:.95}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:25;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+@media (max-width:760px){
+.links{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;background:var(--wood);padding:6px 20px 14px;gap:0}
+.links.open{display:flex}.links a{padding:12px 0;font-size:17px;border-bottom:1px solid rgba(255,255,255,.12)}
+.links a.m-only{display:block;color:var(--brass);font-weight:700;border-bottom:0}
+.menu{display:block}nav>.btn{display:none}
+.enq{grid-template-columns:1fr;padding:24px 20px}section{padding:50px 0}.hero{padding:56px 0 52px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#top">Punjab <span>Wood</span> Works</a>
+<div class="links" id="lk"><a href="#categories">Categories</a><a href="#shop">Furniture</a><a href="#wood">Our wood</a><a href="#process">How it works</a><a href="#contact">Contact</a><a class="m-only" href="#enquiry">Get a quote</a></div>
+<a class="btn" href="#enquiry">Get a quote</a>
+<button class="menu" id="mb" aria-expanded="false" aria-controls="lk">Menu</button>
+</nav></div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+<h1>Solid wood furniture, built to last.</h1>
+<p class="lead">Beds, sofas, tables and more, handmade by our carpenters in Ludhiana. Ready designs or made to your size.</p>
+<div class="cta"><a class="btn" href="#shop">See furniture</a><a class="btn ghost" href="#enquiry">Custom order</a></div>
+<div class="trust"><div><b>100%</b>Solid wood</div><div><b>Custom</b>Any size or design</div><div><b>Free</b>Home delivery in Ludhiana</div></div>
+</div></section>
+
+<section id="categories"><div class="wrap">
+<h2>Shop by category</h2><p class="sub">Everything for your home, made from real wood.</p>
+<div class="cats">
+<a class="cat" href="#shop" data-go="Beds"><div class="slot pic">Beds photo<img src="images/beds.jpg" alt="Beds" onerror="this.remove()"></div><b>Beds</b></a>
+<a class="cat" href="#shop" data-go="Sofas"><div class="slot pic">Sofas photo<img src="images/sofas.jpg" alt="Sofas" onerror="this.remove()"></div><b>Sofas</b></a>
+<a class="cat" href="#shop" data-go="Tables"><div class="slot pic">Tables photo<img src="images/tables.jpg" alt="Tables" onerror="this.remove()"></div><b>Tables</b></a>
+<a class="cat" href="#shop" data-go="Storage"><div class="slot pic">Wardrobes photo<img src="images/wardrobes.jpg" alt="Wardrobes" onerror="this.remove()"></div><b>Wardrobes</b></a>
+<a class="cat" href="#shop" data-go="Chairs"><div class="slot pic">Chairs photo<img src="images/chairs.jpg" alt="Chairs" onerror="this.remove()"></div><b>Chairs</b></a>
+</div></div></section>
+
+<section id="shop" class="alt"><div class="wrap">
+<h2>Our furniture</h2><p class="sub">Popular designs. Every piece can be changed in size, polish and fabric.</p>
+<div class="tabs" id="tabs"></div>
+<div class="grid" id="grid"></div>
+<p class="note">Prices shown are sample amounts. Final price depends on size, wood and finish.</p>
+</div></section>
+
+<section id="wood"><div class="wrap">
+<h2>The wood we use</h2><p class="sub">We choose seasoned, well-dried timber so your furniture does not crack or warp.</p>
+<div class="woods">
+<div><b>Sheesham</b><span>Strong, dark grain. Best for beds and tables.</span></div>
+<div><b>Teak</b><span>Lasts for decades. Handles heat and moisture.</span></div>
+<div><b>Mango wood</b><span>Light colour and value for money.</span></div>
+<div><b>Oak</b><span>Hard and clean. Good for modern designs.</span></div>
+</div>
+<p class="note">Edit this list to match the woods you actually work with.</p>
+</div></section>
+
+<section id="process" class="alt"><div class="wrap">
+<h2>How a custom order works</h2><p class="sub">From your idea to your living room.</p>
+<ol class="steps">
+<li><b>Tell us what you need</b><span>Share size, design and budget by WhatsApp or visit the workshop.</span></li>
+<li><b>Get design and price</b><span>We send a sketch, wood options and a clear quote.</span></li>
+<li><b>We build it</b><span>Our carpenters make it. You see photos during the work.</span></li>
+<li><b>Delivery and fitting</b><span>We deliver and set it up at your home.</span></li>
+</ol>
+<div class="gallery" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:34px">
+<div class="slot" style="aspect-ratio:4/3">Workshop photo</div><div class="slot" style="aspect-ratio:4/3">Carpenters at work</div><div class="slot" style="aspect-ratio:4/3">Finished project</div>
+</div>
+</div></section>
+
+<section id="enquiry"><div class="wrap">
+<div class="enq">
+<div><h2>Get a free quote</h2><p class="sub">Tell us what you want. We reply on WhatsApp with the price and a design idea.</p>
+<p style="opacity:.8;font-size:15px">Prefer to talk? Call us or visit the workshop.</p></div>
+<form id="f" novalidate>
+<label>Your name<input id="n" autocomplete="name" required></label>
+<label>Phone number<input id="p" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number" required></label>
+<label>What do you need?<select id="c"><option>Bed</option><option>Sofa</option><option>Dining or other table</option><option>Wardrobe</option><option>Chair</option><option>Full home furniture</option><option>Something else</option></select></label>
+<label>Details (size, wood, budget)<textarea id="m"></textarea></label>
+<div class="err" id="e" role="alert"></div>
+<button class="btn" type="submit">Send on WhatsApp</button>
+</form></div>
+</div></section>
+
+<section id="contact" style="padding-top:0"><div class="wrap">
+<h2>Visit our workshop</h2><p class="sub">See the wood and finish before you decide.</p>
+<div class="contact">
+<div class="card"><b>Address</b>Add full workshop address, Ludhiana, Punjab</div>
+<div class="card"><b>Phone / WhatsApp</b><a href="tel:+919999999999">+91 99999 99999</a></div>
+<div class="card"><b>Email</b><a href="mailto:info@example.com">info@example.com</a></div>
+<div class="card"><b>Timings</b>Mon–Sat, 10 AM – 7 PM</div>
+</div>
+<div class="slot map">Google Map will be added here</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Punjab Wood Works. All rights reserved.</div></footer>
+<a class="btn wa" id="wa" href="#enquiry">WhatsApp us</a>
+
+<script>
+// Change to the shop's WhatsApp number (country code + number, no + or spaces)
+var PHONE="919999999999";
+var P=[["Sheesham King Bed","Beds","Sheesham","From ₹32,000","beds"],["Teak Storage Bed","Beds","Teak","From ₹45,000","storage_bed"],["3-Seater Wooden Sofa","Sofas","Sheesham","From ₹38,000","3seater_sofa"],["L-Shape Sofa Set","Sofas","Mango wood","From ₹52,000","lsofa"],["6-Seater Dining Table","Tables","Sheesham","From ₹28,000","dining_table"],["Coffee Table","Tables","Mango wood","From ₹9,500","cofee_table"],["Study Table","Tables","Oak","From ₹12,000","study_table"],["Office Table","Tables","Sheesham","From ₹18,000","office_table"],["3-Door Wardrobe","Storage","Teak","From ₹36,000","3door_wardrobe"],["Dining Chair (set of 4)","Chairs","Sheesham","From ₹14,000","4dining_chair"]];
+var T=["All","Beds","Sofas","Tables","Storage","Chairs"],tabs=document.getElementById("tabs"),grid=document.getElementById("grid");
+function show(cat){
+  Array.prototype.forEach.call(tabs.children,function(b){b.setAttribute("aria-pressed",b.textContent===(cat==="Storage"?"Storage":cat))});
+  grid.innerHTML=P.filter(function(p){return cat==="All"||p[1]===cat}).map(function(p){
+    var msg=encodeURIComponent("Hi, I am interested in: "+p[0]);
+    return '<div class="item"><div class="slot pic">Photo of '+p[0]+'<img src="images/'+p[4]+'.jpg" alt="'+p[0]+'" onerror="this.remove()"></div><div class="in"><h3>'+p[0]+'</h3><div class="wd">'+p[2]+'</div><div class="pr">'+p[3]+'</div><a href="https://wa.me/'+PHONE+'?text='+msg+'">Ask on WhatsApp</a></div></div>'}).join("");
+}
+T.forEach(function(t){var b=document.createElement("button");b.className="tab";b.type="button";b.textContent=t;b.onclick=function(){show(t)};tabs.appendChild(b)});
+show("All");
+Array.prototype.forEach.call(document.querySelectorAll("[data-go]"),function(a){a.addEventListener("click",function(){show(a.getAttribute("data-go"))})});
+var mb=document.getElementById("mb"),lk=document.getElementById("lk");
+mb.addEventListener("click",function(){var o=lk.classList.toggle("open");mb.setAttribute("aria-expanded",o);mb.textContent=o?"Close":"Menu"});
+lk.addEventListener("click",function(e){if(e.target.tagName==="A"){lk.classList.remove("open");mb.textContent="Menu";mb.setAttribute("aria-expanded",false)}});
+document.getElementById("wa").href="https://wa.me/"+PHONE+"?text="+encodeURIComponent("Hi, I want to know about your wooden furniture.");
+document.getElementById("f").addEventListener("submit",function(ev){
+  ev.preventDefault();
+  var n=document.getElementById("n").value.trim(),p=document.getElementById("p").value.replace(/\D/g,""),e=document.getElementById("e");
+  if(!n){e.textContent="Enter your name.";return}
+  if(p.length<10){e.textContent="Enter a valid 10-digit phone number.";return}
+  e.textContent="";
+  var msg="Furniture enquiry\nName: "+n+"\nPhone: "+p+"\nNeed: "+document.getElementById("c").value+"\nDetails: "+(document.getElementById("m").value||"-");
+  window.open("https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg),"_blank");
+});
+</script>
+</body>
+</html>
